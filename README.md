@@ -1,6 +1,6 @@
 # Mark Penzlin
 
-Student focused on data science and AI agents, based in Salzburg, Austria. I like building systems that do real work end to end: from the data pipeline to the LLM agent to the app people use. Visiting student at UC Berkeley EECS in fall 2025.
+Information Systems graduate passionate about AI Agents, Data, Automation and Tech. I like building systems that do real work end to end: from the data pipeline to the LLM agent to the app people use. Previously worked for Red Bull, Scalable Capital, VC and visiting student at UC Berkeley in fall 2025.
 
 ## Current project
 
@@ -8,8 +8,8 @@ Student focused on data science and AI agents, based in Salzburg, Austria. I lik
 
 An AI rental agent for the German housing market. It searches like a real estate agent, contacts landlords on the user's behalf and reports back in a chat.
 
-- **Listing pipeline:** ingests ImmoScout24, Immowelt and Kleinanzeigen every two minutes, normalizes and geocodes listings (PostgreSQL/PostGIS) and finds the same flat across portals via MinHash text similarity and perceptual image hashing
-- **LLM agent (Claude):** contacts landlords only after the user approves a listing, turns their replies into structured data, schedules viewings and answers status questions
+- **Listing pipeline:** ingests real estate websites every two minutes, normalizes and geocodes listings (PostgreSQL/PostGIS) and finds the same flat across portals via MinHash text similarity and perceptual image hashing
+- **LLM agent:** contacts landlords only after the user approves a listing, turns their replies into structured data, schedules viewings and answers status questions
 - **Guardrails:** rule-based fraud checks, an isolated reader model without tools, a policy check on outgoing data and rate limits; models are chosen against a golden-case eval set
 - **iOS app (React Native/Expo):** guided onboarding interview, in-app chat with the agent and push updates
 - **Infrastructure:** Docker Compose on a VPS, Caddy for HTTPS
@@ -26,7 +26,7 @@ ML pipeline that screens Trump's social media posts in real time, classifies the
 
 **MarkLer** · *04/2026 – 05/2026* · first prototype of ImmoMark
 
-Web app (Next.js, Prisma) that pulls ImmoScout24 listings via Apify, matches them to the user's criteria and lets an LLM agent write tailored applications, handle landlord replies and escalate sensitive questions to the user.
+Web app (Next.js, Prisma) that pulls real estate listings via Apify, matches them to the user's criteria and lets an LLM agent write tailored applications, handle landlord replies and escalate sensitive questions to the user.
 
 **futurepace** · *04/2026*
 
@@ -36,7 +36,7 @@ Self-hosted running dashboard for a Raspberry Pi: syncs runs from Strava every 1
 
 - **Languages:** Python (pandas, NumPy, scikit-learn), SQL, TypeScript
 - **Data engineering:** Snowflake, dbt, Dagster, PostgreSQL/PostGIS
-- **AI:** LLM agents, Claude API, evals, MCP
+- **AI:** LLM agents, Claude API, evals, MCP, tools, Guardrails
 - **Apps & infrastructure:** React Native/Expo, Next.js, FastAPI, D3.js, Docker, Raspberry Pi, Git
 
 ## Contact
