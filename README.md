@@ -18,11 +18,11 @@ The repository is private. Happy to give a code walkthrough or demo on request.
 
 ## Other projects
 
-**TrumpTradeAnalyzer** · *no longer pursued*
+**TrumpTradeAnalyzer** · *03/2026 – 04/2026, no longer pursued*
 
-ML pipeline that screened Trump's Twitter posts in real time, classified their sentiment (trained on ~10K posts), predicted market impact, recommended the instruments most likely to move and placed trades via a broker API.
+ML pipeline that screened Trump's Truth Social posts in real time, classified their sentiment (trained on ~10K posts), predicted market impact, recommended the instruments most likely to move and placed trades via a broker API.
 
-The thesis held up: in 08/2026 Trump Media launched Truth API, a paid feed that sells trading firms faster access to Trump's Truth Social posts for up to $100K a month.
+The thesis held up: four months later, in 08/2026, Trump Media launched Truth API, a paid feed that sells trading firms faster access to Trump's Truth Social posts for up to $100K a month.
 
 ## Side projects
 
