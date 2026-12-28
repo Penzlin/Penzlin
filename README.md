@@ -1,6 +1,6 @@
 # Mark Penzlin
 
-Information Systems graduate passionate about AI Agents, Data, Automation and Tech. I like building systems that do real work end to end: from the data pipeline to the LLM agent to the app people use. Previously worked for Red Bull, Scalable Capital, VC and visiting student at UC Berkeley in fall 2025.
+Information Systems graduate passionate about Data, Automation, AI Agents and Tech. I like building systems that do real work end to end: from the data pipeline to the LLM agent to the app people use. Previously worked for Red Bull, Scalable Capital, VC and visiting student at UC Berkeley in fall 2025.
 
 ## Current project
 
